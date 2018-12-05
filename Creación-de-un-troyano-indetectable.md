@@ -16,6 +16,11 @@ Al clicar en 'Create Server' entramos en la creación de un usuario, este usuari
 
 ![](https://i.ibb.co/QX474jj/kairos.png)
 
+Vemos que el 'Usuario' está creado, ahora solo tendremos que empezar a crear el troyano, clicamos en nuestro Usuario y después clicamos en forward para proeder a crear el Servidor.
 
+![](https://i.ibb.co/n0pLVSG/forward.png)
 
+El próximo paso será establecer una dirección IP y un puerto de conexión, primero de todo clicamos en 'Add' y dejamos la IP '127.0.0.1', después de esto seleccionamos un puerto, en mi caso he seleccionado el puerto 6667, pero servirá cualquier puerto que no esté en funcionamiento. También es importante dejar el apartado 'Password' en blanco.
+
+![](https://i.ibb.co/VwmFHsQ/dns-and-port-conection.png)
 

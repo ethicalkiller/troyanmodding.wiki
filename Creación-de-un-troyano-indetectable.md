@@ -4,6 +4,9 @@ El primer paso será abrir cybergate.
 
 ![](https://i.ibb.co/LtTNzrS/cybergate.png)
 
+Una vez abierto, entraremos en control center y pondremos el cybergate en funcionamiento haciendo click en 'START'.
+
+![](https://i.ibb.co/MCVQ5Wv/troyano2.png) 
 
 
 

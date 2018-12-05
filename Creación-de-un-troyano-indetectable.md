@@ -1,12 +1,20 @@
-En este espacio vamos a aprender como crear un troyano indetectable con el método Hexing. En el primer paso procederemos a crear un server(Troyano) con cybergate, una herramienta muy sencilla de utilizar, lo usaremos para crear nuestro troyano.
+En este espacio vamos a aprender como crear un troyano indetectable con el método Hexing. En el primer paso procederemos a crear un server(Troyano) con cybergate, una herramienta muy sencilla de utilizar, el cual utilizaremos para crear nuestro troyano.
 
-El primer paso será abrir cybergate.
+El primer paso será abrir Cybergate.
 
 ![](https://i.ibb.co/LtTNzrS/cybergate.png)
 
-Una vez abierto, entraremos en control center y pondremos el cybergate en funcionamiento haciendo click en 'START'.
+Una vez abierto, entraremos en 'Control Center' y pondremos el cybergate en funcionamiento haciendo click en 'START'.
 
 ![](https://i.ibb.co/MCVQ5Wv/troyano2.png) 
+
+Cuando Cybergate esté en funcionamiento procederemos a crear nuestro server. Dentro de 'Control Center' encontramos una pestaña con el nombre 'Builer' Vemos que dentro de este hay un opción llamada 'Create Server' con esto procedemos a crear el Troyano que se conectará remotamente a nuestro receptor Cybergate.
+
+![](https://i.ibb.co/HPLwH7r/builder.png)
+
+Al clicar en 'Create Server' entramos en la creación de un usuario, este usuario servirá para tener guardada la creación de nuestro server, es decir, si yo he creado anteriormente un Troyano llamado 'Kairos' tendré guardada la configuración de este mismo. Ponemos nombre a nuestro troyano y clicamos en 'OK'.
+
+![](https://i.ibb.co/QX474jj/kairos.png)
 
 
 

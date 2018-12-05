@@ -2,7 +2,7 @@ En este espacio vamos a aprender como crear un troyano indetectable con el méto
 
 El primer paso será abrir cybergate.
 
-![](file:///C:/Users/mario/Pictures/cybergate.PNG)
+![](https://ibb.co/gT04Mdy)
 
 
 

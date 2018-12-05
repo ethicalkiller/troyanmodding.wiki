@@ -1,6 +1,8 @@
 En este espacio vamos a aprender como crear un troyano indetectable con el método Hexing. En el primer paso procederemos a crear un server(Troyano) con cybergate, una herramienta muy sencilla de utilizar, el cual utilizaremos para crear nuestro troyano.
 
-El primer paso será abrir Cybergate.
+1. Creación del Server.
+
+El primer paso será abrir Cybergate recomiendo utilizar la versión V3.4.2 aunque en las capturas sea la más antigua ya que el funcionamiento es mejor, dejaré las dos para que podáis elegir cual usar.
 
 ![](https://i.ibb.co/LtTNzrS/cybergate.png)
 
@@ -20,7 +22,7 @@ Vemos que el 'Usuario' está creado, ahora solo tendremos que empezar a crear el
 
 ![](https://i.ibb.co/n0pLVSG/forward.png)
 
-El próximo paso será establecer una dirección IP y un puerto de conexión, primero de todo clicamos en 'Add' y dejamos la IP '127.0.0.1', después de esto seleccionamos un puerto, en mi caso he seleccionado el puerto 6667, pero servirá cualquier puerto que no esté en funcionamiento. También es importante dejar el apartado 'Password' en blanco.
+El próximo paso será establecer una dirección IP y un puerto de conexión, primero de todo clicamos en 'Add' y dejamos la IP '127.0.0.1', después de esto seleccionamos un puerto, en mi caso he seleccionado el puerto 6667, pero servirá cualquier puerto que no esté en funcionamiento. También es importante seleccionar una contraseña o dejarla por defecto.
 
 ![](https://i.ibb.co/VwmFHsQ/dns-and-port-conection.png)
 
@@ -35,4 +37,14 @@ La siguiente pestaña es 'Message' en esta pestaña podemos customizar un mensaj
 Uno de los últimos pasos es seleccionar si queremos que nuestro malware tenga un keylogger, la función del keylogger es guardar las pulsaciones en el teclado del equipo infectado, en nuestro caso lo dejaremos como está.
 
 ![](https://i.ibb.co/hMc0Wsp/keylogger.png)
+
+Cambiamos a la pestaña 'Anti-Debug', Esta paso tiene la funcionalidad de cancelar la ejecución del Troyano si en el equipo de la supuesta "victima" encontrara una de las siguientes configuraciones, para realizar esta practica cancelamos todos presionando sobre la pestaña 'uncheck all'.
+
+![](https://i.ibb.co/ncbmFKz/debug.png)
+
+En la última pestaña solamente tendremos que presionar sobre 'create server' y elegir un sitio donde guardar nuestro troyano, con esto damos por finalizada la parte de creación del server.
+
+![](https://i.ibb.co/s6P4YMh/server.png)
+
+2.Fase de encriptado.
 

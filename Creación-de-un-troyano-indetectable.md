@@ -24,3 +24,15 @@ El próximo paso será establecer una dirección IP y un puerto de conexión, pr
 
 ![](https://i.ibb.co/VwmFHsQ/dns-and-port-conection.png)
 
+En este momentos tenemos la Ip seleccionada y el puerto, ahora procedemos a configurar la instalación del troyano, para ello, clicamos sobre la pestaña 'Installation', en este paso deberemos seleccionar en primer lugar la instalación para 'Windows' una vez seleccionado el sistema operativo al que queremos atacar, borramos el apartado llamado 'directory'. Una vez configurado esto, podemos hacer el troyano persistente si queremos, esto significaría que cada vez que la víctima encendiera el Pc nos aparecería como conectado, nosotros para esta práctica no vamos a seleccionarlo, pero si quisiéramos solo tendríamos que clicar sobre las cajas que marcaré con un circulo azul, la configuración de instalación debería quedar como en la imagen.
+
+![](https://i.ibb.co/hDSkC7j/installation.png)
+
+La siguiente pestaña es 'Message' en esta pestaña podemos customizar un mensaje que aparecerá cuando ejecutemos el troyano, En esta práctica no vamos a poner ningún mensaje ya que cuanto menos sepa la supuesta víctima de la existencia del malware mejor.
+
+![](https://i.ibb.co/Vm3HKdh/message.png)
+
+Uno de los últimos pasos es seleccionar si queremos que nuestro malware tenga un keylogger, la función del keylogger es guardar las pulsaciones en el teclado del equipo infectado, en nuestro caso lo dejaremos como está.
+
+![](https://i.ibb.co/hMc0Wsp/keylogger.png)
+

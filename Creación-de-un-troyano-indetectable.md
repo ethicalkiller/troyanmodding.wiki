@@ -66,4 +66,6 @@ Guardado nuestro programa, es hora de probar su funcionamiento para ver si conti
 
 ![](https://i.ibb.co/s6VHycN/funciona.png)
 
+Podemos observar que hemos creado conexión eso significa que nuestro troyano funcionam, ahora es momento de pasar a la próxima fase.
 
+3.Edición Hexadecimal

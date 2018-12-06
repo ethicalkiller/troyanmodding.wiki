@@ -62,6 +62,8 @@ Cuando nuestro server esté seleccionado, solo tenemos que encryptarlo y buscarl
 
 ![](https://i.ibb.co/sQHbJvQ/cryptado.png)
 
+Guardado nuestro programa, es hora de probar su funcionamiento para ver si continua funcionando todo perfectamente, el troyano encryptado lo he llamo 'secry' así que voy a probar su funcionamiento solo para asegurar que funciona correctamente, de funcionar, habremos acabado la fase de encryptación.
 
+![](https://i.ibb.co/s6VHycN/funciona.png)
 
 

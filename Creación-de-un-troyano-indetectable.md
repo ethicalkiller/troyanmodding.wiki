@@ -69,3 +69,33 @@ Guardado nuestro programa, es hora de probar su funcionamiento para ver si conti
 Podemos observar que hemos creado conexión eso significa que nuestro troyano funcionam, ahora es momento de pasar a la próxima fase.
 
 3.Edición Hexadecimal
+
+En este momento tenemos el servidor creado, encryptado y funcionando perfectamente, así que, es hora de empezar a editar el código una vez encryptado para quitar firmas que puedan ser cazadas por el antivirus. Para esto, necesitamos utilizar un anotador encryptado con el mismo programa que hemos usado para encryptar nuestro servidor, Hacemos esto porque si cada vez que probamos a quitar un trozo de código hexadecimal ejecutáramos el troyano, podría causar daños en nuestro equipo, es por eso que vamos a utilizar un anotador para no causar estos daños. En la práctica yo voy a usar el anotador HxC pero cualquier otro sería válido.
+
+Empezamos encryptando el anotador con 'Blackblinder', para esto es necesario que se repita el procedimiento seguido con el servidor encryptado previamente.
+
+![](https://i.ibb.co/s6VHycN/funciona.png)
+
+Personalmente el procedimiento que he usado es crear una carpeta llamada ofset, para poder guardar ahí las pruebas y probar su funcionamiento. Cuando tengamos el anotador encryptado, solo tendremos que proabr su funcionamiento ejecutandolo. Al ejecutarlo nos sale la opción de anotar, esto crea un archivo .txt en su interior, cada vez que presionas en anotar, este guarda el nombre del archivo que ha anotado para que sea más fácil llevar la cuenta.
+
+![](https://i.ibb.co/JzqCs3M/anotador.png)
+
+Ya tenemos el anotador preparado para hacer las pruebas, ahora es momento de abrir el anotador encryptado con 'Hex editor' o un editor hexadecimal lo que cada uno prefiera.
+
+![](https://i.ibb.co/R97dnWs/hex-editor.png)
+
+El proceso para hacer el troyano indetectable se basa en seleccionar palabras sueltas, o letras e ir rellenando con puntos, para ir quitando trazas que el antivirus pudiera cazar. por ejemplo en el primer intento vamos a quitar la palabra DOS que vemos en el principio y probamos que pasa. Seleccionamos el texto que deseamos quitar, hacemos click derecho, seleccionamos 'fill' y solamente tendremos que presionar en 'OK'.
+
+![](https://i.ibb.co/M9sXRR3/fill.png)
+
+Al editar este trozo de código, no sabremos si el anotador funcionara correctamente, lo que debemos hacer es guardar el archivo como .exe, en este caso lo llamaremos ofset2, una vez guardado solo tendremos que intentar ejecutarlo para comprobar su funcionamiento.
+
+![](https://i.ibb.co/cNr7Yzt/ofset2.png)
+
+Podemos observar que se ejecuta correctamente, ahora solo habría que ir quitando código hasta que viéramos que cada vez lo detectan menos antivirus, en el caso de que el anotador encryptado no se ejecutara, solo habría que volver al anterior anotador que tenemos, por ejemplo, si el 'ofset2' no hubiera funcionado, lo que tendría que hacer es volver al archivo 'ofset' una vez en el otro archivo borraría el archivo 'ofset2' e intentaría quitar una linea de código distinta.
+
+Esto es toda la explicación, espero que os haya gustado, y que le deis utilidad. El uso de estos conocimientos quedan a responsabilidad de quien los use, todo esto que muestro aquí lo hago con un fin educativo, espero que la conciencia supere la ambición a la hora de usar esto y que sea todo por aprender y conocer más sobre el mundo del hacking. Muchas grácias, un saludo.
+
+
+
+

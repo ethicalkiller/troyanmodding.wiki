@@ -54,5 +54,14 @@ Como hemos dicho anteriormente continuamos ejecutando el crypter 'Blackblinder'.
 
 ![](https://i.ibb.co/GFk3F48/blackb.png)
 
+Una vez ejecutado tenemos que encryptar el server, para ello clicamos en el boton con el signo de la suma, después buscamos nuestro server.
+
+![](https://i.ibb.co/zXZ0Z9z/buscar-blackb.png)
+
+Cuando nuestro server esté seleccionado, solo tenemos que encryptarlo y buscarle una ruta, clicamos en el último cuadrado pequeño de la derecha que tiene forma de una archivo .zip, acto seguido buscamos una ruta para el archivo.
+
+![](https://i.ibb.co/sQHbJvQ/cryptado.png)
+
+
 
 

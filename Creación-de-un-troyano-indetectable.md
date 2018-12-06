@@ -48,3 +48,11 @@ En la última pestaña solamente tendremos que presionar sobre 'create server' y
 
 2.Fase de encriptado.
 
+La fase de encryptado se utiliza para hacer el troyano indetectable, o al menos reducir el número de antivirus que lo cacen. En esta fase utilizaremos 'Blackbinder' hay más tipos de crypters, por lo general, los antivirus tienen registrados todos los crypters que son free, dificultando mucho el poder crear un troyano indetectable con uno de estos crypters. Lo más recomendable es comprar un crypter único en internet, al ser los únicos usando ese crypter, será mucho más difícil que un antivirus pueda cazarlo, de todas maneras vamos a continuar la práctica con un crypter free intentado hacerlo lo más indetectable posible.
+
+Como hemos dicho anteriormente continuamos ejecutando el crypter 'Blackblinder'.
+
+![](https://i.ibb.co/GFk3F48/blackb.png)
+
+
+
